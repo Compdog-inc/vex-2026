@@ -9,7 +9,6 @@
 ## Configure & Build (macOS, zsh)
 
 ```zsh
-cd /Users/vladimir/Documents/vex-vscode-projects/2025_Control
 cmake -S . -B build \
   -DCMAKE_TOOLCHAIN_FILE=cmake/toolchain-vexv5.cmake \
   -DVEX_SDK_PATH="$HOME/sdk" \
